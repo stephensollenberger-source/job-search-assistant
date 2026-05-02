@@ -1,0 +1,4 @@
+saved_resume.txt
+__pycache__/
+*.pyc
+.env
